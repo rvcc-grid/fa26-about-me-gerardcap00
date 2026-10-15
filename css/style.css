@@ -30,3 +30,32 @@ header, #hero {
     width: 300px; 
     text-align: center;
 }
+
+/* hobbies/* 
+
+#hobbies ul li:nth-child(even) {
+    color: #242b5c; 
+}
+    /* gallery */
+
+    #gallery { padding: 20px;
+    
+    }
+
+
+    #gallery img { max-width: 100%; 
+    
+    }
+
+    /* article */ 
+   /*{ border:1px solid;} */ 
+    #lit { 
+    margin-bottom: 8rem;
+    }
+    #lit div{ 
+    padding: 2rem; 
+    max-width: 700px; 
+    margin-right: auto;
+    margin-left: auto;
+    }
+
