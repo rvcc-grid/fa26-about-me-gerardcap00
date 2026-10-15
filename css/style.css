@@ -1,0 +1,32 @@
+body { background-color: #00D907;
+    color: #000000;
+    font-family: 'Libre Caslon Condensed', serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Libre Caslon Condensed', serif;
+    font-size: 350%;
+}
+
+header, #hero { 
+    text-align: center;
+
+}
+
+
+/* The Hero */ 
+ 
+#hero, footer { 
+   text-align: center;
+    padding: 50px;
+    background-color: blue;
+    color: red;
+    border: 5px solid black;
+    border-radius: 10px;
+}
+
+
+#hero img { 
+    width: 300px; 
+    text-align: center;
+}
