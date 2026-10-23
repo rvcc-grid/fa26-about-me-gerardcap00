@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    
+, initial-scale=1.0">
+    <title>Flex and Grid</title>
+</head>
+<body>
+    <h1> flexbox </h1>
+
+    <div id="flexbox"> 
+<div id="child1"> child 1</div>
+<div id="child2"> child 2</div>
+<div id="child3"> child 3</div>
+<div id="child4"> child 4</div>
+<div id="child5"> child 5</div>
+<div id="child6"> child 6</div>
+<div id="child7"> child 7</div>
+<div id="child8"> child 8</div>
+<div id="child9"> child 9</div>     
+
+    </body>
+</div>
+
+<style>  
+
+#flexbox {
+    display: flex;
+    flex-direction: reverse;
+    justify-content: flex-end;
+    align-items: flex-start;
+    height: 200px;
+    background-color: rgb(233, 237, 238);
+    border: 2px solid rgb(245, 243, 243);
+    flex-flow: row no-wrap;
+    align-content: flex-end;
+
+    gap: 10px;
+    
+}
+#flexbox > div { border: 2px solid rgb(252, 251, 251); }
+
+#child1 { flex-grow: 1; 
+
+}
+#child2 { flex-grow: 2; 
+padding: 10px;
+background-color: rgb(236, 236, 242);}
+
+#child3 { flex-shrink: 1; }
+#child4 { flex-shrink: 2; }
+#child5 { flex-basis: 100px; }
+#child6 { flex-basis: 200px; }
+#child7 { flex: 1 1 100px; }
+#child8 { flex: 2 1 100px; }
+#child9 { flex: 1 2 100px; }
+
+
+</style>
+<h1> grid </h1>
+<div id="grid">
+    <div id="grid-child1"> grid child 1</div>
+    <div id="grid-child2"> grid child 2</div>
+    <div id="grid-child3"> grid child 3</div>
+    <div id="grid-child4"> grid child 4</div>
+
+    <style>
+        #grid {
+            display: grid;
+            grid-template-columns: 30% 70%;
+            grid-template-rows: 50px 1fr auto;
+           grid-template-areas: 
+            "header header"
+            "nav    body    "
+            "footer footer";
+           
+        }
+        #grid > div { border: 2px solid black; }
+        
+
+
+
+</body>
+</html>
