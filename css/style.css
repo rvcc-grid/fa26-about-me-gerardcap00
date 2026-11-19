@@ -14,11 +14,11 @@ h6 {
     font-size: 350%;
 }
 
-header,
-#hero {
+header {
     text-align: center;
 
-}
+} 
+
 
 
 /* The Hero */
