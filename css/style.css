@@ -133,7 +133,6 @@ footer {
 
 #lit div {
     padding: 12rem;
-    max-height: 550px;
 
 }
 
@@ -201,6 +200,14 @@ footer {
     }
 
 }
+/* ipad media state*/
+
+
+
+
+
+
+
 
 /* desktop size */
 @media screen and (width >=1200px) {
@@ -222,16 +229,18 @@ footer {
     #gallery figure {
         display: block;
     }
-#lit div { 
-    display: grid;
-    grid-template-columns: 1fr 1fr 0fr 1fr;
+    #lit div { 
 
+        columns: 11em;
+        padding: 8rem;
+    
 
-   
- 
+    }
+    #lit p:first-child {
 
-}
-
+        margin-top: 0;
+        margin-left: 0;
+    }
 
 
 }
