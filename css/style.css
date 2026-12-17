@@ -16,6 +16,14 @@ h6 {
 
 header {
     text-align: center;
+    text-transform: uppercase;
+    font-size: 70%;
+
+}
+
+a.navbar-links:hover {
+    color: rgb(249, 8, 4);
+    
 
 }
 
@@ -33,6 +41,7 @@ footer {
     border-radius: 10px;
     font-size: 30px;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
+
 }
 
 
@@ -277,10 +286,60 @@ margin-top: 50px;
         margin: 15px 0;
     }
 
+@media screen and (max-width: 650px) { 
+    .menu { 
+        flex-direction: column;
+    }
+.menu .logo label {
+    display: block;
+    cursor: pointer;
+    position: relative;
+    width: 30px;
+    height: 30px;
+}
+.menu .logo label::before {
+    position: absolute;
+    content: 'menu';
+    font-family:'material-icons';
+    top: 0;
+    left: 0;
+    font-size: 30px;
+}
+.menu .items { 
+    width: 100%;
+    flex-direction: column;
+}
+.menu .items{ 
+    width: 100%;
+    padding: 15px;
+    border-radius: 0;
+    border-top: 0.5mm solid rgb(52, 53, 71);
+}
+    #lit div {
 
+        columns: 11em;
+        padding: 8rem;
+    }
+@media screen and (width > 960px) {
+    #gallery figure {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        justify-items: center;
 
+    }
 
+    #gallery figcaption {
+        display: flex;
+        justify-content: center;
+        align-items: center;
 
+    }
+@media screen and (width < 760px)   {
+    .navbar-links {
+        display: column;
+        display: center;
+    }
+}
 
 /* desktop size */
 @media screen and (width >=1200px) {
